@@ -1,0 +1,69 @@
+HTTrack3.49-2+htsswf+htsjava launched on Fri, 26 Sep 2025 12:36:09 at https://www.cannavibes.ca/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://www.cannavibes.ca/ -O1 "C:\My Web Sites\vape store" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+12:37:59	Error: 	"Not Found" (404) at link https://themexriver.com/appilo-theme/digital-marketing/wp-content/uploads/sites/51/2021/10/icon-bg.png (from https://www.cannavibes.ca/wp-content/themes/appilo/css/business-expert.css?ver=6.2.3)
+12:38:00	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=2163
+12:38:00	Warning: 	File has moved from https://www.cannavibes.ca/?p=2163 to https://www.cannavibes.ca/420-celebrations-at-canna-vibes-the-best-scarborough-weed-shop/
+12:38:26	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=2161
+12:38:26	Warning: 	File has moved from https://www.cannavibes.ca/?p=2161 to https://www.cannavibes.ca/looking-for-weed-near-me-in-scarborough/
+12:38:26	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=2156
+12:38:26	Warning: 	File has moved from https://www.cannavibes.ca/?p=2156 to https://www.cannavibes.ca/beginners-guide-to-cannabis/
+12:38:26	Error: 	"Not Found" (404) at link https://www.cannavibes.ca/wp-json/wp/v2/users/2 (from https://www.cannavibes.ca/author/saje/)
+12:38:34	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=2155
+12:38:34	Warning: 	File has moved from https://www.cannavibes.ca/?p=2155 to https://www.cannavibes.ca/what-is-distillate-thc/
+12:38:35	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=2152
+12:38:35	Warning: 	File has moved from https://www.cannavibes.ca/?p=2152 to https://www.cannavibes.ca/infused-pre-rolls-what-are-they/
+12:38:49	Warning: 	Moved Permanently for https://www.cannavibes.ca/category/blog/page/1/
+12:38:49	Warning: 	File has moved from https://www.cannavibes.ca/category/blog/page/1/ to https://www.cannavibes.ca/category/blog/
+12:38:49	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=2084
+12:38:49	Warning: 	File has moved from https://www.cannavibes.ca/?p=2084 to https://www.cannavibes.ca/unlock-exclusive-rewards-with-the-canna-vibes-loyalty-program/
+12:38:50	Error: 	"Not Found" (404) at link https://www.cannavibes.ca/wp-json/wp/v2/users/1 (from https://www.cannavibes.ca/author/azureconcept/)
+12:38:50	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=2082
+12:38:50	Warning: 	File has moved from https://www.cannavibes.ca/?p=2082 to https://www.cannavibes.ca/understanding-terpenes-in-cannabis/
+12:38:50	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=2083
+12:38:50	Warning: 	File has moved from https://www.cannavibes.ca/?p=2083 to https://www.cannavibes.ca/infused-pre-rolls-the-ultimate-cannabis-experience/
+12:38:50	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=2080
+12:38:50	Warning: 	File has moved from https://www.cannavibes.ca/?p=2080 to https://www.cannavibes.ca/how-to-clean-a-bong/
+12:38:50	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=2081
+12:38:50	Warning: 	File has moved from https://www.cannavibes.ca/?p=2081 to https://www.cannavibes.ca/best-cannabis-strains-for-productivity/
+12:38:51	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=1965
+12:38:51	Warning: 	File has moved from https://www.cannavibes.ca/?p=1965 to https://www.cannavibes.ca/exploring-the-different-ways-to-consume-cannabis/
+12:38:53	Error: 	"Not Found" (404) at link https://www.cannavibes.ca/wp-json/wp/v2/users/3 (from https://www.cannavibes.ca/author/canna-vibes/)
+12:38:53	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=2079
+12:38:53	Warning: 	File has moved from https://www.cannavibes.ca/?p=2079 to https://www.cannavibes.ca/best-cannabis-strains-for-a-relaxing-night-in/
+12:38:53	Warning: 	Moved Permanently for https://www.cannavibes.ca/tag/cannabis-care/page/1/
+12:38:53	Warning: 	File has moved from https://www.cannavibes.ca/tag/cannabis-care/page/1/ to https://www.cannavibes.ca/tag/cannabis-care/
+12:38:53	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=1
+12:38:53	Warning: 	File has moved from https://www.cannavibes.ca/?p=1 to https://www.cannavibes.ca/what-to-expect-when-visiting-a-legal-cannabis-dispensary-in-scarborough/
+12:38:54	Warning: 	Moved Permanently for https://www.cannavibes.ca/tag/freshness/page/1/
+12:38:54	Warning: 	File has moved from https://www.cannavibes.ca/tag/freshness/page/1/ to https://www.cannavibes.ca/tag/freshness/
+12:38:54	Warning: 	Moved Permanently for https://www.cannavibes.ca/tag/storage/page/1/
+12:38:54	Warning: 	File has moved from https://www.cannavibes.ca/tag/storage/page/1/ to https://www.cannavibes.ca/tag/storage/
+12:38:54	Warning: 	Moved Permanently for https://www.cannavibes.ca/tag/storage-tips/page/1/
+12:38:54	Warning: 	File has moved from https://www.cannavibes.ca/tag/storage-tips/page/1/ to https://www.cannavibes.ca/tag/storage-tips/
+12:38:54	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=2078
+12:38:54	Warning: 	File has moved from https://www.cannavibes.ca/?p=2078 to https://www.cannavibes.ca/a-guide-to-different-cannabis-concentrates/
+12:38:54	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=8
+12:38:54	Warning: 	File has moved from https://www.cannavibes.ca/?p=8 to https://www.cannavibes.ca/how-to-properly-store-your-cannabis-for-maximum-freshness/
+12:38:54	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=6
+12:38:54	Warning: 	File has moved from https://www.cannavibes.ca/?p=6 to https://www.cannavibes.ca/what-do-you-call-your-weed-a-fun-guide/
+12:38:56	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=5
+12:38:56	Warning: 	File has moved from https://www.cannavibes.ca/?p=5 to https://www.cannavibes.ca/understanding-terpenes-in-cannabis-a-guide/
+12:38:57	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=4
+12:38:57	Warning: 	File has moved from https://www.cannavibes.ca/?p=4 to https://www.cannavibes.ca/how-to-use-cannabis-responsibly-dos-and-donts/
+12:38:59	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=3
+12:38:59	Warning: 	File has moved from https://www.cannavibes.ca/?p=3 to https://www.cannavibes.ca/the-history-of-cannabis-from-ancient-times-to-modern-legalization/
+12:39:00	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=2
+12:39:00	Warning: 	File has moved from https://www.cannavibes.ca/?p=2 to https://www.cannavibes.ca/beginners-guide-to-cannabis-what-new-consumers-should-know/
+12:39:01	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=2008
+12:39:01	Warning: 	File has moved from https://www.cannavibes.ca/?p=2008 to https://www.cannavibes.ca/why-you-should-visit-the-best-cannabis-dispensary-in-scarborough/
+12:39:01	Warning: 	Moved Permanently for https://www.cannavibes.ca/?p=1997
+12:39:01	Warning: 	File has moved from https://www.cannavibes.ca/?p=1997 to https://www.cannavibes.ca/tips-for-rolling-the-perfect-joint/
+
+HTTrack Website Copier/3.49-2 mirror complete in 2 minutes 53 seconds : 574 links scanned, 542 files written (31635446 bytes overall) [21976360 bytes received at 127030 bytes/sec], 12391777 bytes transferred using HTTP compression in 236 files, ratio 19%, 6.4 requests per connection
+(4 errors, 54 warnings, 0 messages)
